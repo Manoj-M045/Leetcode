@@ -44,6 +44,7 @@ My Leetcode Solutions
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Manoj-M045/Leetcode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Manoj-M045/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Manoj-M045/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2974-minimum-number-game](https://github.com/Manoj-M045/Leetcode/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/Manoj-M045/Leetcode/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
@@ -86,12 +87,14 @@ My Leetcode Solutions
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Manoj-M045/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Manoj-M045/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manoj-M045/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2974-minimum-number-game](https://github.com/Manoj-M045/Leetcode/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/Manoj-M045/Leetcode/tree/master/3731-find-missing-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Manoj-M045/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Manoj-M045/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2974-minimum-number-game](https://github.com/Manoj-M045/Leetcode/tree/master/2974-minimum-number-game) |
 ## Math
 |  |
 | ------- |
@@ -215,6 +218,7 @@ My Leetcode Solutions
 | [0844-backspace-string-compare](https://github.com/Manoj-M045/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1688-count-of-matches-in-tournament](https://github.com/Manoj-M045/Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [1920-build-array-from-permutation](https://github.com/Manoj-M045/Leetcode/tree/master/1920-build-array-from-permutation) |
+| [2974-minimum-number-game](https://github.com/Manoj-M045/Leetcode/tree/master/2974-minimum-number-game) |
 ## Pigeonhole Principle
 |  |
 | ------- |
