@@ -98,6 +98,7 @@ My Leetcode Solutions
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Manoj-M045/Leetcode/tree/master/0009-palindrome-number) |
 | [0263-ugly-number](https://github.com/Manoj-M045/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Manoj-M045/Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Manoj-M045/Leetcode/tree/master/0326-power-of-three) |
