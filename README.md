@@ -99,6 +99,7 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Manoj-M045/Leetcode/tree/master/0009-palindrome-number) |
+| [0231-power-of-two](https://github.com/Manoj-M045/Leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Manoj-M045/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Manoj-M045/Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Manoj-M045/Leetcode/tree/master/0326-power-of-three) |
@@ -206,6 +207,7 @@ My Leetcode Solutions
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Manoj-M045/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Manoj-M045/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Manoj-M045/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/Manoj-M045/Leetcode/tree/master/0342-power-of-four) |
@@ -243,6 +245,7 @@ My Leetcode Solutions
 | [0021-merge-two-sorted-lists](https://github.com/Manoj-M045/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Manoj-M045/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manoj-M045/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Manoj-M045/Leetcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Manoj-M045/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Manoj-M045/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Manoj-M045/Leetcode/tree/master/0342-power-of-four) |
