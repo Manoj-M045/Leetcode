@@ -1,16 +1,15 @@
 class Solution {
     public int countDigits(int num) {
-        int copy=num;
-        int digit;
         int count=0;
+        int digit;
+        int copy=num;
         while(copy>0){
             digit=copy%10;
             if(num%digit==0){
                 count++;
             }
-            copy/=10;
+            copy=copy/10;
         }
         return count;
-        
     }
 }
