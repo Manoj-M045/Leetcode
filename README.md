@@ -14,6 +14,7 @@ My Leetcode Solutions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Manoj-M045/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manoj-M045/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Manoj-M045/Leetcode/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Manoj-M045/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Manoj-M045/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Manoj-M045/Leetcode/tree/master/0268-missing-number) |
@@ -101,6 +102,7 @@ My Leetcode Solutions
 | ------- |
 | [0009-palindrome-number](https://github.com/Manoj-M045/Leetcode/tree/master/0009-palindrome-number) |
 | [0202-happy-number](https://github.com/Manoj-M045/Leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Manoj-M045/Leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Manoj-M045/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Manoj-M045/Leetcode/tree/master/0268-missing-number) |
@@ -205,6 +207,7 @@ My Leetcode Solutions
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Manoj-M045/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Manoj-M045/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Bit Manipulation
@@ -391,4 +394,20 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Manoj-M045/Leetcode/tree/master/0020-valid-parentheses) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
