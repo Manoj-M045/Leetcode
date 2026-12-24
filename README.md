@@ -101,6 +101,7 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Manoj-M045/Leetcode/tree/master/0009-palindrome-number) |
+| [0172-factorial-trailing-zeroes](https://github.com/Manoj-M045/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/Manoj-M045/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Manoj-M045/Leetcode/tree/master/0231-power-of-two) |
