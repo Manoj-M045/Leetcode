@@ -100,6 +100,7 @@ My Leetcode Solutions
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Manoj-M045/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Manoj-M045/Leetcode/tree/master/0009-palindrome-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/Manoj-M045/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/Manoj-M045/Leetcode/tree/master/0202-happy-number) |
