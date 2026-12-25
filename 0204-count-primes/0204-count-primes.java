@@ -1,7 +1,7 @@
 class Solution {
     public int countPrimes(int n) {
-        int count=0;
         boolean[] prime=new boolean[n];
+        int count=0;
         for(int i=2;i<n;i++){
             prime[i]=true;
         }
