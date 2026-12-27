@@ -123,6 +123,7 @@ My Leetcode Solutions
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Manoj-M045/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3099-harshad-number](https://github.com/Manoj-M045/Leetcode/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Manoj-M045/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3894-traffic-signal-color](https://github.com/Manoj-M045/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -146,6 +147,7 @@ My Leetcode Solutions
 | [1844-replace-all-digits-with-characters](https://github.com/Manoj-M045/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Manoj-M045/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2129-capitalize-the-title](https://github.com/Manoj-M045/Leetcode/tree/master/2129-capitalize-the-title) |
+| [3894-traffic-signal-color](https://github.com/Manoj-M045/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -236,6 +238,7 @@ My Leetcode Solutions
 | [1688-count-of-matches-in-tournament](https://github.com/Manoj-M045/Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [1920-build-array-from-permutation](https://github.com/Manoj-M045/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2974-minimum-number-game](https://github.com/Manoj-M045/Leetcode/tree/master/2974-minimum-number-game) |
+| [3894-traffic-signal-color](https://github.com/Manoj-M045/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Pigeonhole Principle
 |  |
 | ------- |
