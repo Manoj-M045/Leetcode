@@ -117,6 +117,7 @@ My Leetcode Solutions
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Manoj-M045/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Manoj-M045/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manoj-M045/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1492-the-kth-factor-of-n](https://github.com/Manoj-M045/Leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [1688-count-of-matches-in-tournament](https://github.com/Manoj-M045/Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Manoj-M045/Leetcode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2469-convert-the-temperature](https://github.com/Manoj-M045/Leetcode/tree/master/2469-convert-the-temperature) |
@@ -407,6 +408,7 @@ My Leetcode Solutions
 | ------- |
 | [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Manoj-M045/Leetcode/tree/master/0258-add-digits) |
+| [1492-the-kth-factor-of-n](https://github.com/Manoj-M045/Leetcode/tree/master/1492-the-kth-factor-of-n) |
 ## Primality Test
 |  |
 | ------- |
@@ -419,4 +421,8 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Manoj-M045/Leetcode/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
