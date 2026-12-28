@@ -102,6 +102,7 @@ My Leetcode Solutions
 | ------- |
 | [0007-reverse-integer](https://github.com/Manoj-M045/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Manoj-M045/Leetcode/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/Manoj-M045/Leetcode/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/Manoj-M045/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/Manoj-M045/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Manoj-M045/Leetcode/tree/master/0204-count-primes) |
@@ -177,6 +178,7 @@ My Leetcode Solutions
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Manoj-M045/Leetcode/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Manoj-M045/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manoj-M045/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Manoj-M045/Leetcode/tree/master/0268-missing-number) |
@@ -427,4 +429,8 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/Manoj-M045/Leetcode/tree/master/1492-the-kth-factor-of-n) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Manoj-M045/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
