@@ -5,12 +5,17 @@ class Solution {
             int sum=0;
             int digit;
             seen.add(n);
-            while(n!=0){
+            while(n>0){
                 digit=n%10;
                 sum=sum+(digit*digit);
                 n=n/10;
             }
-            n=sum;
+            if(sum==1){
+                return true;
+            }
+            else{
+                n=sum;
+            }
         }
         return n==1;
     }
