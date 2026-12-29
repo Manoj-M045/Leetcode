@@ -131,6 +131,7 @@ My Leetcode Solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Manoj-M045/Leetcode/tree/master/0020-valid-parentheses) |
+| [0058-length-of-last-word](https://github.com/Manoj-M045/Leetcode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/Manoj-M045/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Manoj-M045/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Manoj-M045/Leetcode/tree/master/0290-word-pattern) |
